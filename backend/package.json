@@ -8,12 +8,12 @@
     },
     "devDependencies": {
         "@tailwindcss/vite": "^4.3.5",
-        "concurrently": "^10.0.7",
+        "concurrently": "^10.1.0",
         "laravel-vite-plugin": "^3.2",
         "tailwindcss": "^4.3.3",
-        "vite": "^8.3.8"
+        "vite": "^8.4.6"
     },
     "optionalDependencies": {
-        "@laravel/multiplex": "^0.4.5"
+        "@laravel/multiplex": "^0.4.6"
     }
 }
